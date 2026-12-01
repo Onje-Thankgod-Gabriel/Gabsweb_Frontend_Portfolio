@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /fullstack-gabsweb/
+
+Sitemap: https://gabsweb.com.ng/sitemap.xml
