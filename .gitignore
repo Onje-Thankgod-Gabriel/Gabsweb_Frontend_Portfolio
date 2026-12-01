@@ -13,6 +13,18 @@ desktop.ini
 *.log
 npm-debug.log*
 
-# Environment
+# Environment / local config
 .env
 .env.*
+*.local
+
+# Backups, temp and swap files
+*.bak
+*.backup
+*.tmp
+*.temp
+*.swp
+*~
+
+# Nested reference portfolio (not part of the public release)
+fullstack-gabsweb/
